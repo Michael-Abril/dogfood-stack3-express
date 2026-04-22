@@ -1,0 +1,5 @@
+{
+  "name": "dogfood-stack3-express",
+  "framework": "express",
+  "hosting": "dynamic"
+}
